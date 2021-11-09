@@ -37,7 +37,7 @@ md5长链、 自增序列算法、 摘要算法、哈希法、 普通随机数�
 首先先看下 短链key生成表结构
 
     CREATE TABLE `durl_short_num` (
-    `id` tinyint(11) unsigned NOT NULL AUTO_INCREMENT,
+    `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
     `max_num` int(11) NOT NULL DEFAULT '1' COMMENT '号码段开始值',
     `step` int(11) NOT NULL DEFAULT '1' COMMENT '步长',
     `version` int(11) NOT NULL DEFAULT '1' COMMENT '版本号',
